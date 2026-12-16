@@ -1,0 +1,11 @@
+# server
+server/.venv/
+__pycache__/
+*.pyc
+# ios
+ios/Grabber.xcodeproj/
+ios/build/
+ios/Payload/
+ios/Grabber.ipa
+ios/Support/Info.plist
+.DS_Store

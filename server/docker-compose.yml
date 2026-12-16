@@ -1,0 +1,14 @@
+services:
+  grabber:
+    build: .
+    container_name: grabber
+    restart: unless-stopped
+    ports:
+      - "8787:8787"
+    environment:
+      GRABBER_API_KEY: ""          # set a password to lock the server
+      GRABBER_KEEP_MINUTES: "60"   # finished files are deleted after this
+    volumes:
+      - grabber-data:/data
+volumes:
+  grabber-data:
